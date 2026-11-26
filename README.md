@@ -26,6 +26,14 @@ Une deuxième preview utilise la même fiche pour présenter un développeur ful
 
 Ouvrir le dossier du projet dans Android Studio et synchroniser Gradle avec le SDK Android 35 et un JDK 17 ou 21. Lancer la configuration `app`, ou ouvrir `MainActivity.kt` en mode **Split** ou **Design** pour voir les deux previews.
 
+## Captures des previews
+
+Les deux aperçus ont été rendus avec Paparazzi.
+
+| Android junior | Full-stack |
+| --- | --- |
+| ![Fiche de Camille Laurent, développeuse Android junior](docs/profil-android.png) | ![Fiche de Malik Bernard, développeur full-stack](docs/profil-web.png) |
+
 ## Dépôt public
 
 [Profil développeur Compose sur GitHub](https://github.com/FV-1/Profil-Dev-Compose-)
